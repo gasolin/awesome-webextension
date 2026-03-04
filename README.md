@@ -14,10 +14,10 @@ Many thanks to everyone on the [contributor list](https://github.com/gasolin/awe
 
 ## Browsers
 
-* :star2: [Browser support for JavaScript APIs](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs) Browsers Extension APIs compatibility table
+* :star2: [Browser support for JavaScript APIs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs) Browsers Extension APIs compatibility table
 * :flashlight: [Browser support for javascript syntaxes](http://kangax.github.io/compat-table/es6/)
 * [Chrome Extensions](https://developer.chrome.com/extensions)
-* [Firefox Web Extensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions)
+* [Firefox Web Extensions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions)
 * [Microsoft Edge Extensions](https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/)
 * [Opera Extensions](https://dev.opera.com/extensions/)
 
@@ -29,18 +29,18 @@ Many thanks to everyone on the [contributor list](https://github.com/gasolin/awe
 
 ### Howtos
 
-All quotes are comming from [Anatomy of a WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Anatomy_of_a_WebExtension) 
+All quotes are comming from [Anatomy of a WebExtension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension) 
 
 ### Content script
 `Interact with web pages`
 
-* [Your first Web Extension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_first_WebExtension)
+* [Your first Web Extension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension)
 * [Create a Simple Web Extension](https://davidwalsh.name/web-extensions)
 
 ### Browser actions
 `Add buttons to the toolbar`
 
-* [Your second WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension)
+* [Your second WebExtension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_second_WebExtension)
 
 ### Page actions
 `Add buttons to the address bar`
@@ -51,12 +51,12 @@ All quotes are comming from [Anatomy of a WebExtension](https://developer.mozill
 * [How to add a panel to Chrome Dev Tools](https://www.raymondcamden.com/2012/07/15/How-to-add-a-panel-to-Chrome-Dev-Tools)
 
 ### Extension-specific Settings Page
-* [Implement a settings page](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Implement_a_settings_page)
+* [Implement a settings page](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Implement_a_settings_page)
 
 ### Permissions
 `Some API require explicitly declare permissions in manifest.json`
 * [Chrome permissions](https://developer.chrome.com/extensions/declare_permissions)
-* [Firefox permissions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/permissions)
+* [Firefox permissions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/permissions)
 
 ### Chrome Related
 
@@ -66,13 +66,13 @@ All quotes are comming from [Anatomy of a WebExtension](https://developer.mozill
 
 ### Firefox Related
 
-* :flashlight: [Chrome incompatibilities](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Chrome_incompatibilities)
+* :flashlight: [Chrome incompatibilities](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Chrome_incompatibilities)
 * [Mozilla WebExtensions wiki](https://wiki.mozilla.org/WebExtensions)
 * [WebExtensions Experiments](https://webextensions-experiments.readthedocs.io/en/latest/) allowing writte unsupported WebExtensions APIs in an another extension
 * [Communication](https://wiki.mozilla.org/Add-ons/developer/communication)
-* [Porting a legacy Firefox add-on](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Porting_a_legacy_Firefox_add-on)
-* [Porting a Google Chrome extension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Porting_a_Google_Chrome_extension)
-* :beetle: [Debugging popups](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Debugging#Debugging_popups)
+* [Porting a legacy Firefox add-on](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Porting_a_legacy_Firefox_add-on)
+* [Porting a Google Chrome extension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Porting_a_Google_Chrome_extension)
+* :beetle: [Debugging popups](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Debugging#Debugging_popups)
 
 ### Safari Related
 
